@@ -21,10 +21,10 @@ The analysis uses data published by the Italian National Institute of Statistics
 
 The Jupyter notebook documents the data preparation and visualisation process. It works with four ISTAT datasets covering:
 
-1. Valid and non-valid calls by reason for calling (March–October, 2013–2020).
-2. Calls received during 2020, with daily observations and historical comparisons.
-3. Referrals to other services, including anti-violence centres (March–October, 2013–2020).
-4. Reported locations of violent acts (March–October, 2013–2020).
+1. Valid and non-valid calls by reason for calling (2013–2020).
+2. Calls received during 2020 (March-October).
+3. Referrals to other services, including anti-violence centres (2019/2020).
+4. Reported locations of violent acts (2019/2020).
 
 The analysis uses Python, pandas and Plotly to clean and reshape the data and create interactive visualisations.
 
@@ -43,7 +43,7 @@ allcalls = pd.read_excel('1522-dataset.xlsx')
 
 Download the relevant source data from [ISTAT's 1522 data release](https://www.istat.it/en/archivio/250811) and place the required Excel file in the same directory as the notebook before running it.
 
-The notebook also contains Plotly/Kaleido installation commands. Depending on your Python environment, you may need to install the required packages separately.
+The notebook also contains Plotly installation commands. Depending on your Python environment, you may need to install the required packages separately.
 
 ## Data source
 
