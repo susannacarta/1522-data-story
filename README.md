@@ -6,24 +6,17 @@ A data journalism project examining calls to Italy's 1522 helpline for gender-ba
 
 ## Project overview
 
-This project explores how contacts with the 1522 helpline changed during the pandemic, comparing data from 2013 to 2020 and focusing on the March–October period. It investigates changes in the reasons for calls, the timing of contacts during 2020, the services to which callers were referred, and the reported locations of violent acts.
+This project examines how the COVID-19 lockdown affected requests for help to Italy's 1522 helpline for victims of gender-based violence and stalking. Drawing on ISTAT data from March to October 2020 and comparing them with figures from previous years, the analysis explores the sharp increase in valid calls during the pandemic, the timing of this increase in relation to awareness-raising initiatives, and what the data reveal about victims' access to support services.
 
-The analysis uses data published by the Italian National Institute of Statistics (ISTAT).
-
-## Research questions
-
-- How did calls to 1522 change in 2020 compared with previous years, and which reasons for calling accounted for the changes?
-- How did calls evolve throughout 2020, and how did this pattern relate in time to the launch of the 1522 awareness campaign?
-- Did the distribution of referrals to anti-violence centres and other services change?
-- Did the reported locations of violent acts change between 2019 and 2020?
+The project also considers the broader context behind these figures, including the role of anti-violence centres and the persistence of domestic violence during the pandemic. It uses data published by the Italian National Institute of Statistics (ISTAT), alongside reporting on the institutional response to gender-based violence during lockdown.
 
 ## Data and methods
 
 The Jupyter notebook documents the data preparation and visualisation process. It works with four ISTAT datasets covering:
 
 1. Valid and non-valid calls by reason for calling (2013–2020).
-2. Calls received during 2020 (March-October).
-3. Referrals to other services, including anti-violence centres (2019/2020).
+2. Daily calls between 1 March and 31 October in each year from 2013 to 2020.
+3. Referrals to other services, including anti-violence centres (2013-2020).
 4. Reported locations of violent acts (2019/2020).
 
 The analysis uses Python, pandas and Plotly to clean and reshape the data and create interactive visualisations.
@@ -48,7 +41,3 @@ The notebook also contains Plotly installation commands. Depending on your Pytho
 ## Data source
 
 Italian National Institute of Statistics (ISTAT), data on the 1522 helpline for gender-based violence and stalking: [ISTAT data release](https://www.istat.it/en/archivio/250811).
-
-## Author
-
-Susanna Carta
