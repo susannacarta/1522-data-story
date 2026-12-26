@@ -1,0 +1,9 @@
+# Source data
+*.xlsx
+*.xls
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
